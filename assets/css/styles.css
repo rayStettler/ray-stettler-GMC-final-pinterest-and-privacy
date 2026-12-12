@@ -20,7 +20,7 @@
     flex-direction: column;
     align-items: center;       /* Centers horizontally */
     justify-content: flex-start;
-    height: 100vw;
+    height: 104vw;
     position: fixed;
     width: 4vw;
     margin-top: -1vw;
@@ -33,7 +33,7 @@
 }
 
 .content-page {
-    background-color: blue; 
+    /*background-color: blue; */
     margin-left: 5vw; 
     margin-right: 2vw; 
     margin-top: 6vw; 
@@ -63,11 +63,21 @@
 }
 
 .dual-content-boxes {
-    background-color: yellow; 
+    /*background-color: yellow; */ 
     width: 45vw;
     height: 16vw;
     display: flex; 
     flex-direction: column;
     align-items: center; 
+}
+
+.image-link {
+  /* Set a transparent outline initially for a smooth transition */
+  outline: 4px solid transparent;
+  transition: outline-color 0.2s ease, outline-offset 0.2s ease;
+}
+
+.image-link:hover {
+  outline-color: #E60124; /* Outline color */
 }
 
